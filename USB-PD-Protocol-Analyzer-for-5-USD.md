@@ -19,8 +19,8 @@ For about 5 USD in parts, you can create a USB protocol analyzer.
 
  ## Wiring
 
- - On the breadboard, create this [schematic](Schematic) (left part only)
- - Connect it to the Bluepill board according to the [STM32 F1 Family Pin Assignment](STM32-F1-Family#pin-assignment)
+ - On the breadboard, create this [schematic](Schematic#schematic) (left part only)
+ - Connect it to the Bluepill board according to the [STM32 F1 Family Pin Assignment](STM32-F1-Family#pin-assignment) (*Monitor* pins only)
  - Connect the USB C intermediate connector to the breadboard (GND, CC1 and CC2). Note that CC1 and CC2 might be called A5 and B5.
 
 
