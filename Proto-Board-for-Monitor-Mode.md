@@ -1,6 +1,6 @@
-The additional hardware required for several MCUs can easily be implemented on a proto board. They implement the [schematic](Schematic) and add connectors and headers.
+The additional hardware required for several MCUs can easily be implemented on a proto board. The below proto board implements the [schematic](Schematic) and adds connectors and headers.
 
-## Proto Board for Monitor Mode
+
 
 <img src="https://github.com/manuelbl/usb-pd-arduino/wiki/images/Monitor%20Top%20Side.svg" alt="USB PD Monitor Proto Board Top Side">
 
@@ -17,9 +17,13 @@ Note that the relevant signals are called **A5** (for CC1) and **B5** (for CC2).
 <img src="https://github.com/manuelbl/usb-pd-arduino/wiki/images/Monitor%20Proto%20Board.jpeg" alt="Monitor Proto Board" height="400">
 
 
+## Bill of Materials (BOM)
 
-## Proto Board for Sink Mode
-
-<img src="https://github.com/manuelbl/usb-pd-arduino/wiki/images/Sink%20Top%20Side.svg" alt="USB PD Sink Proto Board Top Side">
-
-<img src="https://github.com/manuelbl/usb-pd-arduino/wiki/images/Sink%20Bottom%20Side.svg" alt="USB PD Sink Proto Board Bottom Side">
+Label | Component | Quantity
+:-- | :-- | --:
+LM393P | Dual comparator with open-collector output | 1
+1K | 1kΩ resistor | 1
+3.3K | 3.3kΩ resistor | 2
+– | 6 pin header | 1
+– | 3 pin header | 1
+– | USB C intermediate adaptor board | 1

@@ -26,4 +26,5 @@ In *Sink Mode*, the library acts as a power sink and interacts with a power supp
 Some MCUs require additional components:
 
 - [Schematic](Schematic)
-- [Proto Board Implementation](Proto-Board-Implementation)
+- [Proto Board for Monitor Mode](Proto-Board-for-Monitor-Mode)
+- [Proto Board for Sink Mode](Proto-Board-for-Sink-Mode)
