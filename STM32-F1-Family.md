@@ -1,3 +1,17 @@
+The STM32 F1 family includes popular MCUs like the STM32F103C8 found on the popular *Blue Pill* board.
+
+
+# Supported MCUs / Boards
+
+- STM32F103C8 (used on Blue Pill boards)
+
+
+# Required Additional Components
+
+- For both *monitor* and *sink mode*, an additional comparator is needed to level shift and combine the CC1 and CC2 signals.
+- For transmission in *sink* mode, multiple resistors are needed.
+
+
 # Pin Assignment
 
 STM32 Pin | Board Label | Signal | Monitor | Sink | Peripheral
@@ -17,12 +31,18 @@ Note that both `CC_3V3` pins must be connected. Input capture in the STM32F1 fam
 
 # Exclusive Use of Peripherals
 
-The below peripherals are used exclusively by this USB PD library. They cannot be used – directly or indirectly through Arduino – by other code without interfering with the library operation. As the only ADC is used by the library, `analogRead()` is no longer available. Furthermore, SPI1 is not available if the library is run in power sink mode.
+The below peripherals are used exclusively by this USB PD library. They cannot be used – directly or indirectly – by other code without interfering with the library operation.
+
+The MCU has multiple ADCs. Use `analogRead()` only with pins using ADC2. (*Please provide information about which pin uses which ADC if you know.*)
+
+Furthermore, SPI1 is not available if the library is run in power sink mode. Use one of the other SPI peripherals (and associated pins) if needed.
+
 
 Peripheral | Monitor | Sink | Usage
 :-- |:--:|:--:|:--
 TIM3 | X | X | Timer for scheduling tasks
 TIM2 | X | X | Timer for CC1/CC2 input capture (channel 1 and 3) and triggering the ADC (channel 2)
+EXTI pin 15 | X | X | External interrupt
 DMA1 channel 1 and 5 | X | X | DMA to save captured counter values into memory
 ADC1 | X | X | ADC to monitor to CC1 and CC2 voltage (channel 0 and 1)
 SPI1 |   | X | SPI for transmitting messages
