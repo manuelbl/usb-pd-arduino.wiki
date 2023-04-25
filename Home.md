@@ -1,6 +1,6 @@
 Welcome to USB PD Wiki!
 
-Find the information for creating your own USB Power Delivery application using simple Arduino code.
+Find all the information for creating your own USB Power Delivery application using simple Arduino code, e.g. create a [USB PD Protocol Analzer for 5 USD](USB-PD-Protocol-Analyzer-for-5-USD).
 
 
 ## Monitor Mode
