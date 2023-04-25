@@ -17,3 +17,13 @@ In *Sink Mode*, the library acts as a power sink and interacts with a power supp
 
 - [STM32 F1 Family](STM32-F1-Family)
 - [STM32 F4 Family](STM32-F4-Family)
+- [STM32 G4 Family](STM32-G4-Family)
+- [STM32 L4 Family](STM32-L4-Family)
+
+
+## Additional Components
+
+Some MCUs require additional components:
+
+- [Schematic](Schematic)
+- [Proto Board Implementation](Proto Board Implementation)
