@@ -2,9 +2,9 @@ The additional hardware required for several MCUs can easily be implemented on a
 
 ## Proto Board for Monitor Mode
 
-<img src="https://github.com/manuelbl/usb-pd-arduino/wiki/images/Monitor%20Top%Side.svg" alt="USB PD Monitor Proto Board Top Side">
+<img src="https://github.com/manuelbl/usb-pd-arduino/wiki/images/Monitor%20Top%20Side.svg" alt="USB PD Monitor Proto Board Top Side">
 
-<img src="https://github.com/manuelbl/usb-pd-arduino/wiki/images/Monitor%20Bottom%Side.svg" alt="USB PD Monitor Proto Board Bottom Side">
+<img src="https://github.com/manuelbl/usb-pd-arduino/wiki/images/Monitor%20Bottom%20Side.svg" alt="USB PD Monitor Proto Board Bottom Side">
 
 To monitor the USB PD communication, an intermediate plug needs to be connected between the two USB PD devices. The below USB C adaptor board with both a male and a female USB C connector works.
 
@@ -16,6 +16,6 @@ Note that the relevant signals are called **A5** (for CC1) and **B5** (for CC2).
 
 ## Proto Board for Sink Mode
 
-<img src="https://github.com/manuelbl/usb-pd-arduino/wiki/images/Sink%20Top%Side.svg" alt="USB PD Sink Proto Board Top Side">
+<img src="https://github.com/manuelbl/usb-pd-arduino/wiki/images/Sink%20Top%20Side.svg" alt="USB PD Sink Proto Board Top Side">
 
-<img src="https://github.com/manuelbl/usb-pd-arduino/wiki/images/Sink%20Bottom%Side.svg" alt="USB PD Sink Proto Board Bottom Side">
+<img src="https://github.com/manuelbl/usb-pd-arduino/wiki/images/Sink%20Bottom%20Side.svg" alt="USB PD Sink Proto Board Bottom Side">
