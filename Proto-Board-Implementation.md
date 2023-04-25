@@ -12,7 +12,7 @@ To monitor the USB PD communication, an intermediate plug needs to be connected 
 
 Note that the relevant signals are called **A5** (for CC1) and **B5** (for CC2). *GND* must also be connected to the proto board. 
 
-<img src="https://github.com/manuelbl/usb-pd-arduino/wiki/images/Monitor%20Proto%20Board%20with%20Adapter.jpeg" alt="Monitor Proto Board with Adapter" height="500">
+<img src="https://github.com/manuelbl/usb-pd-arduino/wiki/images/Monitor%20Proto%20Board%20With%20Adapter.jpeg" alt="Monitor Proto Board with Adapter" height="500">
 
 <img src="https://github.com/manuelbl/usb-pd-arduino/wiki/images/Monitor%20Proto%20Board.jpeg" alt="Monitor Proto Board" height="400">
 
