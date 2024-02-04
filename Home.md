@@ -14,8 +14,10 @@ Find all the information for creating your own USB Power Delivery application us
 
 - [STM32 F1 Family](STM32-F1-Family)
 - [STM32 F4 Family](STM32-F4-Family)
+- [STM32 G0 Family](STM32-G0-Family)
 - [STM32 G4 Family](STM32-G4-Family)
 - [STM32 L4 Family](STM32-L4-Family)
+- [X-NUCLEO-SNK1M1](X-NUCLEO-SNK1M1)
 
 
 ## Additional Components

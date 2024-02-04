@@ -4,12 +4,14 @@ The STM32 G4 family is a modern and powerful MCU family. Many chips include a de
 # Supported MCUs / Boards
 
 - Nucleo-G431KB
-- Nucleo-G4474RE
+- Nucleo-G474RE
 
 
 # Required Additional Components
 
 No additional components needed.
+
+Optionally, the [X-NUCLEO-SNK1M1](X-NUCLEO-SNK1M1) shield can be used for the Nucleo-G474RE.
 
 
 # Pin Assignment
@@ -24,10 +26,6 @@ PB4 | A4 | CC2 | X | X | UCPD, CC2
 # Exclusive Use of Peripherals
 
 The below peripherals are used exclusively by this USB PD library. They cannot be used – directly or indirectly – by other code without interfering with the library operation.
-
-As the only ADC is used by the library, `analogRead()` is no longer available.
-
-Furthermore, SPI1 is not available if the library is run in power sink mode. If SPI communication is needed, use another SPI peripheral and its associated pins.
 
 
 Peripheral | Monitor | Sink | Usage
