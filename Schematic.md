@@ -4,6 +4,7 @@ MCU / Board | Monitor | Sink |
 :-- |:-- |:--
 STM32 F1 Family | Comparators | Comparators and resistors for interaction
 STM32 F4 Family | Comparators | Comparators and resistors for interaction
+STM32 G0 Family | None | Resistors for interaction
 STM32 G4 Family | None | Resistors for interaction
 STM32 L4 Family | None<sup>†</sup> | None<sup>†</sup>
 
