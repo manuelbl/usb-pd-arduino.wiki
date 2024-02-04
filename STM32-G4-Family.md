@@ -1,9 +1,10 @@
-The STM32 ^4 family is a modern and powerful MCU family. Many chips include a dedicated USB PD peripheral (called *UCPD*) and thus require no additional hardware.
+The STM32 G4 family is a modern and powerful MCU family. Many chips include a dedicated USB PD peripheral (called *UCPD*) and thus require no additional hardware.
 
 
 # Supported MCUs / Boards
 
 - Nucleo-G431KB
+- Nucleo-G4474RE
 
 
 # Required Additional Components
