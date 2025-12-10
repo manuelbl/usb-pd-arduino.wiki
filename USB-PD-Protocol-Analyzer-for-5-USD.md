@@ -8,7 +8,7 @@ For about 5 USD in parts, you can create a USB protocol analyzer.
 
  - Bluepill development board (with a STM32F103C8 MCU)
  - Breadboard
- - USB C intermediate connector
+ - USB C intermediate breakout board ([Amazon](https://www.amazon.co.uk/dp/B0BC3PYQHJ?_encoding=UTF8&psc=1&ref_=cm_sw_r_cp_ud_dp_19F5D7R4F3KA50FZYZYV))
  - LM393P dual comparator
  - 3.3kΩ resistors (2pcs)
  - 1kΩ resistor
